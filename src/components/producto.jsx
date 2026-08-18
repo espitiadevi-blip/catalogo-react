@@ -1,13 +1,11 @@
-export default function Producto() {
+// src/components/producto.jsx
+export default function Producto({ nombre, precio }) {
   return (
     <article className="producto">
-      <img src="/producto-demo.png" alt="Producto" />
-      <h2>Labial mate</h2>
+      <img src="/producto-demo.png" alt={nombre} />
+      <h2>{nombre}</h2>
       <p>Producto para catálogo de belleza.</p>
-      <strong>$18.000</strong>
+      <strong>${precio}</strong>
     </article>
   );
 }
-
-
-

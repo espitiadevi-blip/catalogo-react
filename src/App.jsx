@@ -1,15 +1,14 @@
-import Producto from "./components/producto.jsx";
+import Producto from "./components/Producto";
 
 function App() {
-  const nombre = "Catálogo Sena";
-
   return (
-    <main className="contenedor">
-      <h1>{nombre}</h1>
-      <p>Productos destacados</p>
-      
-      {/* Llamada al componente */}
-      <Producto />
+    <main className="app">
+      <h1>Wonder Beauty Shop</h1>
+      <section className="catalogo">
+        <Producto />
+        <Producto />
+        <Producto />
+      </section>
     </main>
   );
 }

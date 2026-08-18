@@ -1,5 +1,3 @@
-
-
 export default function Producto() {
   return (
     <article className="producto">
